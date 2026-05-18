@@ -1,0 +1,58 @@
+{
+  "model": "unsloth/Qwen3.6-35B-A3B-NVFP4",
+  "hardware": "NVIDIA GB10, single GPU",
+  "software": {
+    "vllm": "0.20.1"
+  },
+  "mode": "autoregressive_only",
+  "speculative_decoding": "disabled",
+  "mtp": "disabled",
+  "serving": {
+    "max_model_len": 4096,
+    "max_num_batched_tokens": 24576,
+    "max_num_seqs": 256,
+    "gpu_memory_utilization": 0.92,
+    "dtype": "bfloat16",
+    "attention_backend": "flash_attn",
+    "nvfp4_backend": "Marlin",
+    "generation_config": "vllm",
+    "default_chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "synthetic_matrix": {
+    "dataset": "random",
+    "input_tokens": 512,
+    "output_tokens": 128,
+    "num_prompts": 64,
+    "concurrencies": [
+      1,
+      4,
+      8,
+      16,
+      32
+    ]
+  },
+  "task_matrix": {
+    "datasets": [
+      "gsm8k",
+      "math500",
+      "humaneval"
+    ],
+    "num_prompts": 16,
+    "max_new_tokens": 128,
+    "concurrencies": [
+      1,
+      4,
+      8
+    ]
+  },
+  "validation": [
+    "tokenizer and processor loaded",
+    "served model identity matched API",
+    "smoke response non-empty",
+    "Marlin NVFP4 backend confirmed",
+    "all benchmark rows completed successfully"
+  ],
+  "privacy": "Raw operational logs are not published; all paths and private host details are sanitized."
+}

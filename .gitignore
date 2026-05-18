@@ -1,0 +1,21 @@
+# secrets and local config
+.env
+*.env
+.hermes/
+**/config.yaml
+
+# raw/private benchmark artifacts
+raw/
+logs/
+snapshots/
+diagnostics/
+*email-delivery*
+*EMAIL*
+SUCCESS_EMAIL_SENT
+wrapper.log
+server.log
+
+# caches
+__pycache__/
+*.pyc
+.cache/

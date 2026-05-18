@@ -1,0 +1,2 @@
+Using MarlinNvFp4LinearKernel for NVFP4 GEMM
+Using 'MARLIN' NvFp4 MoE backend

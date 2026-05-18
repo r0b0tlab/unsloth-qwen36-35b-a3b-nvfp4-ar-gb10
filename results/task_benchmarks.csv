@@ -1,0 +1,10 @@
+dataset,concurrency,num_prompts,max_new_tokens,latency_s,output_tokens,throughput_tok_s,status
+gsm8k,1,16,128,44.5,2048,45.99,ok
+gsm8k,4,16,128,14.2,2048,144.22,ok
+gsm8k,8,16,128,9.1,2048,224.17,ok
+math500,1,16,128,44.3,2048,46.27,ok
+math500,4,16,128,14.4,2048,142.5,ok
+math500,8,16,128,9.4,2048,218.05,ok
+humaneval,1,16,128,40.4,1871,46.31,ok
+humaneval,4,16,128,14.0,1897,135.92,ok
+humaneval,8,16,128,9.5,1852,195.61,ok
